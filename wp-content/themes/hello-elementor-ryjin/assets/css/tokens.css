@@ -1,0 +1,43 @@
+/* Ryjin - S3B "Electric blue split" design tokens.
+   Extracted from the approved design. The same values appear inline in reference/index.html. */
+:root{
+  /* Colour */
+  --rj-ink:#02040A;        /* page background (body) */
+  --rj-navy:#0B1B3A;       /* hero / contact gradient start, solid navy chips */
+  --rj-royal:#1B3FA6;      /* hero / contact gradient end */
+  --rj-accent:#2F6BFF;     /* electric blue: eyebrows, dots, chip borders, links */
+  --rj-accent-text:#5E8DFF; /* lighter accent for small text: ~6.4:1 on --rj-ink (the base accent is ~4.5:1) */
+  --rj-ice:#EAF0FF;        /* hero "window" panel */
+  --rj-sky:#9FC0FF;        /* "the code." in the headline, small labels on navy */
+  --rj-mist:#B8C7EE;       /* paragraph text on the hero gradient */
+  --rj-text:#F4F6FB;       /* primary text on dark */
+  --rj-muted:#8E9AB8;      /* secondary text, mono labels */
+  --rj-white:#FFFFFF;
+  --rj-warm:#F5A65B;       /* warm accent, used sparingly: logo dot, eyebrow ticks, About frame */
+  --rj-hero-gradient:linear-gradient(135deg,#0B1B3A 0%,#1B3FA6 100%);   /* also used for the Contact slab */
+
+  /* Lines and surfaces (translucent, they sit on --rj-ink) */
+  --rj-line:rgba(120,150,255,.22);
+  --rj-line-strong:rgba(120,150,255,.24);
+  --rj-card:rgba(140,165,255,.075);
+  --rj-card-raised:rgba(140,165,255,.1);
+
+  /* Shape and layout */
+  --rj-radius:14px;
+  --rj-radius-pill:999px;
+  --rj-max:1240px;          /* content column */
+  --rj-gutter:32px;         /* side padding on desktop */
+  --rj-section-pad:96px;    /* top padding of each body section */
+
+  /* Type */
+  --rj-font-display:'Outfit',system-ui,sans-serif;          /* weights 300, 500, 600, 700 */
+  --rj-font-body:'Inter Tight',system-ui,sans-serif;        /* weights 400, 500, 600 */
+  --rj-font-mono:'IBM Plex Mono',ui-monospace,monospace;    /* weights 500, 600, 700 */
+  --rj-h1:clamp(64px,9.6vw,138px);        /* hero headline */
+  --rj-h2:clamp(40px,5vw,72px);         /* section headings */
+  --rj-display:clamp(56px,9.6vw,138px);   /* "Let's talk." (same scale as the hero headline) */
+
+  /* Breakpoints used by the reference CSS (max-width) */
+  --rj-bp-tablet:980px;
+  --rj-bp-phone:620px;
+}
